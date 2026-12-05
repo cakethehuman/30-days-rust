@@ -1,6 +1,6 @@
 # 30-Days-Rust
 
-A 30-day journey to learn Rust, explore systems programming, build backend applications, work with Tauri 2, and implement machine learning algorithms from scratch.
+A 30-day journey to learn Rust, explore systems programming, build backend applications, implement machine learning algorithms from scratch, and explore desktop development with Tauri 2.
 
 ## Learning Goals
 
@@ -8,8 +8,8 @@ A 30-day journey to learn Rust, explore systems programming, build backend appli
 - Learn error handling, traits, generics, and Rust's type system.
 - Explore asynchronous programming and concurrency.
 - Understand backend development and API communication.
-- Learn desktop application development with Tauri 2.
 - Implement Linear Regression and Logistic Regression from scratch using Rust.
+- Explore Rust integration with Tauri 2.
 
 ## Study Schedule
 
@@ -56,65 +56,52 @@ Focus on memory management, concurrency, asynchronous programming, and communica
 
 **Weekly Milestone:** Build a basic Rust backend service that can communicate with APIs and databases.
 
-## Week 3 — Tauri 2 and Desktop Development
+## Week 3 — Machine Learning with Rust: Linear Regression
 
 **December 19–25, 2026**
 
-Focus on learning Tauri 2 architecture and connecting Rust backend functionality with a frontend application.
+Focus on understanding the mathematics behind Linear Regression and implementing it from scratch using Rust.
 
 | Day | Date | Topics / Mission | Link |
 |---|---|---|---|
-| 15 | Dec 19 | Tauri 2 architecture, installation, and project structure | |
-| 16 | Dec 20 | Tauri commands and frontend-to-Rust communication (IPC) | |
-| 17 | Dec 21 | State management and managing application data | |
-| 18 | Dec 22 | Events, asynchronous commands, and background operations | |
-| 19 | Dec 23 | Filesystem access, paths, and application configuration | |
-| 20 | Dec 24 | Security, permissions, capabilities, and Tauri plugins | |
-| 21 | Dec 25 | Review and build a functional desktop application prototype | |
+| 15 | Dec 19 | Linear Regression fundamentals, hypothesis function, weights, and bias | |
+| 16 | Dec 20 | Cost function, Mean Squared Error, and mathematical foundations | |
+| 17 | Dec 21 | Derivatives, partial derivatives, and Gradient Descent | |
+| 18 | Dec 22 | Implement prediction and training using Rust | |
+| 19 | Dec 23 | Learning rate, convergence, and debugging model training | |
+| 20 | Dec 24 | Feature scaling, multiple features, and model evaluation | |
+| 21 | Dec 25 | Complete, test, and benchmark Linear Regression | |
 
-**Weekly Milestone:** Build a basic desktop application using Tauri 2, with Rust handling backend operations.
+**Weekly Milestone:** Implement Linear Regression from scratch, supporting training, prediction, multiple features, and evaluation.
 
-## Week 4 — Machine Learning with Rust
+## Week 4 — Logistic Regression and Tauri 2
 
 **December 26, 2026 – January 3, 2027**
 
-Focus on implementing machine learning algorithms from scratch using Rust. The main goal is to understand the mathematics and translate the algorithms into working Rust code.
+Focus on implementing Logistic Regression from scratch, then explore the Rust-specific parts of Tauri 2.
 
-### Part 1 — Linear Regression
-
-**December 26–28 (3 Days)**
+### Part 1 — Logistic Regression
 
 | Day | Date | Topics / Mission | Link |
 |---|---|---|---|
-| 22 | Dec 26 | Linear Regression fundamentals, hypothesis function, weights, bias, and Mean Squared Error | |
-| 23 | Dec 27 | Gradient Descent, derivatives, learning rate, and parameter updates | |
-| 24 | Dec 28 | Model evaluation, convergence, feature scaling, and completing Linear Regression | |
-
-**Milestone:** Implement Linear Regression from scratch, including training, prediction, and evaluation.
-
-### Part 2 — Logistic Regression
-
-**December 29 – January 1 (4 Days)**
-
-| Day | Date | Topics / Mission | Link |
-|---|---|---|---|
-| 25 | Dec 29 | Logistic Regression fundamentals, sigmoid function, probability prediction, and decision boundaries | |
-| 26 | Dec 30 | Binary Cross-Entropy, gradients, and Gradient Descent | |
-| 27 | Dec 31 | Classification thresholds, confusion matrix, precision, recall, and F1-score | |
-| 28 | Jan 1 | Feature scaling, regularization, model testing, and completing Logistic Regression | |
+| 22 | Dec 26 | Logistic Regression fundamentals, sigmoid function, and probability prediction | |
+| 23 | Dec 27 | Binary Cross-Entropy and its mathematical foundations | |
+| 24 | Dec 28 | Gradients, derivatives, and Gradient Descent implementation | |
+| 25 | Dec 29 | Implement Logistic Regression training and prediction in Rust | |
+| 26 | Dec 30 | Decision thresholds, confusion matrix, precision, recall, and F1-score | |
+| 27 | Dec 31 | Feature scaling, regularization, testing, and completing Logistic Regression | |
 
 **Milestone:** Implement Logistic Regression from scratch, including training, prediction, and classification evaluation.
 
-### Final Review and Comparison
-
-**January 2–3 (2 Days)**
+### Part 2 — Tauri 2 Integration
 
 | Day | Date | Topics / Mission | Link |
 |---|---|---|---|
-| 29 | Jan 2 | Refactoring, testing, benchmarking, and organizing both algorithms into a reusable Rust ML library | |
-| 30 | Jan 3 | Compare Rust and Python implementations, evaluate performance, and review the 30-day journey | |
+| 28 | Jan 1 | Tauri 2 architecture, Rust commands, and frontend-to-Rust communication (IPC) | |
+| 29 | Jan 2 | Application state, asynchronous commands, and API integration | |
+| 30 | Jan 3 | Integrate, test, and review the Rust desktop application workflow | |
 
-**Final Milestone:** Complete both Linear Regression and Logistic Regression implementations in Rust and compare their results with Python implementations.
+**Final Milestone:** Complete both regression algorithms and understand how Rust communicates with a frontend through Tauri 2.
 
 ---
 
@@ -127,7 +114,7 @@ Focus on implementing machine learning algorithms from scratch using Rust. The m
 | Optimization | Gradient Descent | Gradient Descent |
 | Training | Weight and bias updates | Weight and bias updates |
 | Evaluation | MSE, RMSE, R² | Accuracy, Precision, Recall, F1 |
-| Additional | Feature scaling | Decision threshold and regularization |
+| Additional | Feature scaling, multiple features | Decision threshold, regularization |
 
 **Implementation Principles:**
 
