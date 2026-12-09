@@ -1,2 +1,6 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
     Checking day3_4 v0.1.0 (C:\Users\wilsen\OneDrive\Desktop\2026 projects\30-day-rust\day3_4)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.27s
+error: could not compile `day3_4` (bin "day3_4" test) due to 6 previous errors; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `day3_4` (bin "day3_4") due to 6 previous errors; 1 warning emitted
